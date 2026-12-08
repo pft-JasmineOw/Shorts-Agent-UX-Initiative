@@ -116,7 +116,7 @@ O2 不設「哪一邊要贏」，只要能分出高低，leads 就有依據。
 - **INV-2 — 字串歸屬：** placeholder、`Next`、`Skip` 是產品端字串；卡片標題、選項、確認與調整的標題由 agent 提供。（D2）
 - **INV-3 — 上行內容：** 使用者選了選項之後，按 `Next` 才送出，上行內容是該選項的 `prompt` 全文，不送 `choice_id`。（D1、D7）
 - **INV-4 — 單一確認：** 單一確認（`final_result_OfferConfirm`）一律顯示提問頁，有確認、調整、`Next` 三個元素，沒有快速回覆按鈕。（D6）
-- **INV-5 — 設定交給 engine：** 提問頁都有打字列。使用者要求不支援的設定時，由 engine 提供支援的選項，直到選到合法值為止；產品端不出自己的錯誤訊息，也不重跳題。（D9）
+- **INV-5 — 選單都有打字列，設定交給 engine：** 只要是選單，都有打字列，使用者可以不選選項、直接打字回答。範圍包括產品端自出的 S1 三題與 S2 素材題，以及 agent 回傳的每一種提問頁（`final_result_AskUser`、`final_result_AskImageSource`、`final_result_OfferConfirm`、穿著題）。`final_result_AskFields` 本身就是可編輯欄位，不另加。（D9；eBug YCA264726P0008，老闆反饋 11/26）使用者要求不支援的設定時，由 engine 提供支援的選項，直到選到合法值為止；產品端不出自己的錯誤訊息，也不重跳題。（D9）
 - **INV-6 — 卡片種類：** `final_result_AskUser`、`final_result_AskImageSource`、`final_result_AskFields`、`final_result_OfferConfirm` 都是正式卡片。B1 產品資訊是唯讀表（`offer_table`，`product_details`）。（D8）
 - **INV-7 — Skip：** S1 的 `Skip` 保留已答的題，這一題與之後各題用預選值。S2 沒有 `Skip`。agent 提問頁一定顯示 `Skip`，由產品端提供。（D3、D4、D5）
 - **INV-8 — 對話標題：** 對話標題是使用者的第一句輸入，不由 LLM 取名。（D11）
