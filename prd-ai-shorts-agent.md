@@ -126,7 +126,7 @@ O2 不設「哪一邊要贏」，只要能分出高低，leads 就有依據。
 - **INV-12 — 點數不足的按鈕：** 升級 Pro 沒有贈點。Plus 在「差額 ≤ Pro 每週續點」時出 `Upgrade to Pro`；結算階段與影片步驟只出 `Buy credits`；Pro 一律出 `Buy credits`。（D15）
 - **INV-13 — 穿著題：** 影片裡有人物時，agent 在人物來源確定之後（上傳或 AI 生成）、生成主角圖之前，一定問一題穿著，不分 skill。卡片是 `T ＋ Q`，和 C1 方向同型。第一個選項固定是 `Keep outfit from photo`（沒有人物照時不出現），其餘由 agent 依影片方向提 3 套。可以打字，也可以 `Skip`；Skip 時由 agent 依影片方向決定。（ch.8 §4，老闆反饋）
 - **INV-14 — Agent 訊息：** agent 給使用者看的訊息最多兩句：第一句說剛完成什麼，第二句用 `Next, I'll …` 說下一步；這一步是提問時，第二句就是問題。不稱讚使用者的選擇、不重述風格細節、不寫 `We can move forward…, or you can adjust…` 這類句子。生成影片前寫出影片長度與預估時間。外觀描述一句話、15 個字以內，只寫看得到的顏色、形狀、材質。使用者按 `Skip` 之後，agent 回覆的第一句要說它選了什麼。（ch.8 §3、§5，老闆反饋）
-- **INV-15 — 選項卡標題一致：** 選項卡標題由 agent 依上下文寫，和問句講同一件事、用同一個詞。例：問 `How should the video open?`，標題寫 `Opening`，不能寫成 `Choose Creative Direction`。（ch.8 §5，老闆反饋）
+- **INV-15 — 選項卡標題一致：** 選項卡標題由 agent 依上下文寫，和問句講同一件事、用同一個詞。例：問 `How should the video open?`，標題寫 `Opening`，不能寫成 `Choose Creative Direction`。單一確認的確認選項寫成下一步動作、動詞開頭，例 `Generate video`、`Create storyboard`，讓使用者知道按下去會發生什麼。（ch.8 §5、feedback_1204 簡報，老闆反饋）
 - **INV-16 — 使用者看得到的名稱：** agent 一律用一般說法：`Opening`（不用 Creative Direction／Creative Concept／creative hook）、`Product details`（不用 Product Identity & Appearance Proposal）、`Product photos`（不用 Product packshot sheet）、`Main character`（不用 Protagonist Character Sheet）、`Video plan`（不用 15-Second Commercial Plan／Production Plan）、`Storyboard`（不用 Commercial Storyboard／visual storyboard still）。（ch.8 §5，老闆反饋）
 
 ## Shared nouns and seams
