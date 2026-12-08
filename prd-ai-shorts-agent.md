@@ -32,7 +32,7 @@ updated: "2026-12-08"
 | 1 | Engine 合約（AG-UI） | 事件、卡片、上行格式、API、`request_top_up` 中斷與接續、結算機制 | Engine RD（Jan） | Trac：wiki.perfectcorp.com/trac/ai-at/wiki/ai-shorts-agent-api、…/ai-shorts-agent-agui |
 | 2 | 動態扣點共用規格 v1.0 | 預留、結算、取消，可用點數，公司吸收成本，第一次任務的說明 | Jasmine | https://claude.ai/artifact/3JAr85zon7htYVhn7RXjTn |
 | 3 | 本 initiative PRD | 三個產品共用的 OKR、invariant、名詞、epic 拆分 | Jasmine | 本 repo |
-| 4 | 各產品 epic PRD | 各產品的入口、畫面、會員與付費、需求與 story | Jasmine × 各 team lead | E01 YCA：perfect-corp/youcam-ai-bmad `_bmad-output/prd-epic-yca-ai-shorts/`；E02 YCM app、E03 Muse web：待寫 |
+| 4 | 各產品 epic PRD | 各產品的入口、畫面、會員與付費、需求與 story | Jasmine × 各 team lead | E01 YCA：perfect-corp/youcam-ai-bmad `_bmad-output/prd-epic-yca-ai-shorts/`；E02 YCM app：perfect-corp/YouCamMuse `_bmad-output/initiative-ai-shorts/`；E03 Muse web：待寫 |
 
 - 結算規則以第 1 層 engine 的機制為準，即使第 2 層寫法不同（INV-10）。
 - Confluence YW「[1.33] Shorts V2 — Agentic Chat Flow」與 ch.0–ch.8、Ref A 是導入 BMad 之前的規格來源，現在只作為 YCA 字串與畫面細節的參考。和第 3、4 層不一致時，以第 3、4 層為準（D0）。
@@ -201,8 +201,11 @@ flowchart LR
 詳細規格見 [YCA epic PRD](https://github.com/perfect-corp/youcam-ai-bmad/blob/main/_bmad-output/prd-epic-yca-ai-shorts/prd-epic-yca-ai-shorts.md)。
 
 ### E02 — YCM app AI Shorts Agent
-- YCM app 接上同一個 engine 與扣點規則。
-- 待 Jasmine 與 YCM lead 談完後，在 YouCamMuse repo 寫 epic PRD。
+- YCM app 接上同一個 engine 與扣點規則；AI Shorts 用動態扣點，與 YCM 其他功能的固定價格扣點並存。
+- 入口：「＋」選單、launcher Shorts template、頂部 banner、launcher 第二層 CTA；成品進 History，可從結果頁回到對話。
+- 不推動 OKR-5（YCM 不做 persona）。
+
+詳細規格見 [YCM epic PRD](https://github.com/perfect-corp/YouCamMuse/blob/master/_bmad-output/initiative-ai-shorts/tickets/epic-ai-shorts-agent/prd-epic-ai-shorts-agent/prd-epic-ai-shorts-agent.md)。
 
 Saved for this epic:
 - 入口、內容分類方式可能和 YCA 不同。
